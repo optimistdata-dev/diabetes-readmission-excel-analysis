@@ -1,3 +1,4 @@
+<img src="MY UCI DIABETES PROJECT DASHBOARD.png" width="800">
 Diabetes Patient Analysis (Excel)
 
 Business problem: 
